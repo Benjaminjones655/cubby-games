@@ -1,0 +1,14 @@
+[
+  {
+    "artwork": "https://benjaminjones655.github.io/arrow-the-archer/discovery/cover.png",
+    "attract": "https://benjaminjones655.github.io/arrow-the-archer/discovery/trailer.webm",
+    "id": "arrow-the-archer",
+    "kind": "game",
+    "manifest_url": "https://benjaminjones655.github.io/arrow-the-archer/arcade/manifest.json",
+    "tagline": "Send the silly knights home with a well-aimed arrow.",
+    "teaches": "Changing one thing and observing the result",
+    "title": "Arrow the Archer",
+    "web_url": "https://benjaminjones655.github.io/arrow-the-archer/",
+    "added": "2026-12-22"
+  }
+]
