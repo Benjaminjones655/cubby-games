@@ -7,6 +7,7 @@ One feed for all of our games on the Cubby handheld. Add this address once per p
 ## Games
 
 - [Arrow the Archer](https://github.com/Benjaminjones655/arrow-the-archer)
+- [Biscuit Builds Big](https://github.com/Benjaminjones655/biscuit-builds-big)
 
 ## Add a game
 

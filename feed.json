@@ -10,5 +10,17 @@
     "title": "Arrow the Archer",
     "web_url": "https://benjaminjones655.github.io/arrow-the-archer/",
     "added": "2026-12-22"
+  },
+  {
+    "artwork": "https://benjaminjones655.github.io/biscuit-builds-big/discovery/cover.png",
+    "attract": "https://benjaminjones655.github.io/biscuit-builds-big/discovery/trailer.webm",
+    "id": "biscuit-builds-big",
+    "kind": "game",
+    "manifest_url": "https://benjaminjones655.github.io/biscuit-builds-big/arcade/manifest.json",
+    "tagline": "Build six landmarks with Biscuit and the mole crew, from the first scoop to the ribbon cutting.",
+    "teaches": "Read building plans, count supplies and rotate steel beams into columns.",
+    "title": "Biscuit Builds Big",
+    "web_url": "https://benjaminjones655.github.io/biscuit-builds-big/",
+    "added": "2026-12-24"
   }
 ]
