@@ -8,6 +8,7 @@ One feed for all of our games on the Cubby handheld. Add this address once per p
 
 - [Arrow the Archer](https://github.com/Benjaminjones655/arrow-the-archer)
 - [Biscuit Builds Big](https://github.com/Benjaminjones655/biscuit-builds-big)
+- [Season Quest](https://github.com/Benjaminjones655/season-quest)
 
 ## Add a game
 

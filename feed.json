@@ -22,5 +22,17 @@
     "title": "Biscuit Builds Big",
     "web_url": "https://benjaminjones655.github.io/biscuit-builds-big/",
     "added": "2026-12-24"
+  },
+  {
+    "artwork": "https://benjaminjones655.github.io/season-quest/discovery/cover.png",
+    "attract": "https://benjaminjones655.github.io/season-quest/discovery/trailer.webm",
+    "id": "season-quest",
+    "kind": "game",
+    "manifest_url": "https://benjaminjones655.github.io/season-quest/arcade/manifest.json",
+    "tagline": "Lead a growing team across four stuck seasons and free the season sprites.",
+    "teaches": "Adding, taking away and multiplying small numbers",
+    "title": "Season Quest",
+    "web_url": "https://benjaminjones655.github.io/season-quest/",
+    "added": "2026-12-28"
   }
 ]
